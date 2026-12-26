@@ -58,6 +58,10 @@ Ensure MongoDB is running locally. To start MongoDB Community Server locally:
    ```
    *(Ensure MongoDB URI is set correctly to `mongodb://localhost:27017/prioritycare`)*
 
+   Set `JWT_SECRET_KEY`, `SEED_ADMIN_PASSWORD`, and `SEED_DOCTOR_PASSWORD`
+   in your local `.env` file. These values are required for authentication
+   and seeding and must never be committed to the repository.
+
 5. **Seed the database (Admin and Doctors):**
    Run the seed script to pre-populate required system users:
    ```bash
